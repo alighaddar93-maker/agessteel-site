@@ -59,6 +59,17 @@ jobs:
           if git diff --cached --quiet; then
             echo "Aucun changement — rien à publier."
             echo "modifie=false" >> "$GITHUB_OUTPUT"
+            # Battement de cœur : GitHub éteint les robots des dépôts inactifs 60 jours
+            # (c'est ce qui a coupé le site le 22/12/2026). Si le dernier enregistrement
+            # date de plus de 20 jours, on en fait un tout petit pour rester « vivant ».
+            # (fichier à la racine, PAS dans site/ : ça ne republie pas le site pour rien)
+            AGE_JOURS=$(( ( $(date +%s) - $(git log -1 --format=%ct) ) / 86400 ))
+            if [ "$AGE_JOURS" -ge 20 ]; then
+              date -u +"%Y-%m-%dT%H:%M:%SZ" > .robot-vivant
+              git add .robot-vivant
+              git commit -m "chore: battement de cœur — le robot reste allumé"
+              git push
+            fi
           else
             git commit -m "sync: mise à jour du catalogue depuis Dropbox"
             git push
