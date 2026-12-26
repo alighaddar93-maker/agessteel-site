@@ -72,6 +72,10 @@ jobs:
             fi
           else
             git commit -m "sync: mise à jour du catalogue depuis Dropbox"
+            # Se mettre à jour avant d'enregistrer : si quelqu'un a poussé un changement
+            # pendant que le robot travaillait, on le récupère au lieu d'échouer
+            # (panne du 26/12/2026 : push refusé « fetch first » après 30 min de travail)
+            git pull --rebase origin main || true
             git push
             echo "modifie=true" >> "$GITHUB_OUTPUT"
           fi
