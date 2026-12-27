@@ -140,7 +140,6 @@
  "Gates/Swing gate!/Swing gate (009).png": "a0225e15ccdb3a8b8875101dbd7e95dad22a6004c59d25b13bcfd6fc55288e0a",
  "Gates/Swing gate!/Swing gate (011).png": "deb4f96abbe927645ec54f3f6bc61f86fd4c37ef7f63c40b7921bcb44d66acc5",
  "Gates/Swing gate!/Swing gate (014)!.png": "55a65a0b1c67932ad1be09bd21b89e1c2f119d75eaad3e0229ca6e2d83ce3b15",
- "Tables and chairs/Chair/Chair (003).jpg": "0a0ed222bead1304da982cab41f07d3b515f47a0eea58468eb47ed581b52b997",
  "Tables and chairs/Chair/Chair (004).jpg": "68ce4d764b5bf52447666a4409ec2c2ae8dd94c4dc143c532360ceb568c9f6b3",
  "Tables and chairs/Chair/Chair (005).jpg": "7a3ece6a2b9dcf739baf8bee3bf49c008858982f954e86e8925a69ff4e803b67",
  "Tables and chairs/Chair/Chair (006).jpg": "b7b55bf8c94587d1978caec115eab79bdb6241b37f25964866363a98dc6a2abf",
@@ -2486,5 +2485,8 @@
  "Windows/Window hyb/Window hyb (008).jpg": "3d52d438b34c09e50e0e524344c1cc20f3e95194be93c940ef8aa1b7d783b385",
  "Windows/Window hyb/Window hyb (009).jpg": "336c522e29ef8a704ef48674875bc0fdf7c244b2dcb99f2dd2c53dc9e5794e8e",
  "Windows/Window hyb/Window hyb (011).jpg": "b7e98fc22a3f4f34c08360bc168c0c0985121cad8a6e2d69311fef68d17f3f76",
- "Windows/Window hyb/Window hyb (010).jpg": "d36a8e10504391477486007cf871d9e0f44beef55723c1e99509dda7d37ac77d"
+ "Windows/Window hyb/Window hyb (010).jpg": "d36a8e10504391477486007cf871d9e0f44beef55723c1e99509dda7d37ac77d",
+ "Indoor stairs/Stairs (005).jpg": "a0ecaf487db91d75bb521c7100baaad44b0b8812085429da0e8cffb3500fdd8b",
+ "Indoor stairs/Stairs (006)!.jpg": "c379ed6050395d16bb80aea3585b1f4e0538badaef92f687ac1e1477b2dd1d31",
+ "Tables and chairs/Chair/Chair (003).jpg": "121779b54da08c36701fa268d84a30d5e19854c2cc33dd7b4e1fea9acb1b8025"
 }
